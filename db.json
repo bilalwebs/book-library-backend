@@ -1,0 +1,40 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "genre": "Classic Fiction",
+      "readingStatus": "Read",
+      "year": 1925,
+      "description": "A classic American novel set in the summer of 1922, following narrator Nick Carraway's interactions with mysterious millionaire Jay Gatsby."
+    },
+    {
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "genre": "Romance",
+      "year": 1813,
+      "readingStatus": "Read",
+      "description": "A romantic novel that critiques the British landed gentry at the end oy.",
+      "id": 4
+    },
+    {
+      "id": 5,
+      "title": "The Catcher in the Rye",
+      "author": "J.D. Salinger",
+      "genre": "Coming-of-age Fiction",
+      "readingStatus": "Read",
+      "year": 1951,
+      "description": "A story about teenage rebellion and angst, told by 16-year-old Holden Caulfield."
+    },
+    {
+      "title": "Personal Book Library Manager",
+      "author": "Bilal",
+      "genre": "Fiction",
+      "year": 2021,
+      "readingStatus": "Unread",
+      "description": "",
+      "id": 6
+    }
+  ]
+}
